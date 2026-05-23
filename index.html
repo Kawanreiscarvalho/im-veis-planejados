@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VivaDecora | Transforme seu lar</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- BANNER DE DEMONSTRAÇÃO -->
+    <div class="demo-banner">
+        <i class="fas fa-flask"></i> SITE DEMONSTRAÇÃO | Versão de apresentação - Todos os dados são fictícios 
+        <i class="fas fa-code-branch"></i>
+    </div>
+
+    <!-- Header / Navegação -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-home"></i>
+                <span>VivaDecora</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="sobre.html" class="nav-link">Sobre & Local</a>
+                <button class="nav-btn btn-login" onclick="abrirLogin()">Login ADM</button>
+            </nav>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Transforme seu lar em um verdadeiro lar</h1>
+                <p>Móveis planejados, decoração exclusiva e o melhor design para sua casa</p>
+                <a href="agendar.html" class="btn-agendar-visita">
+                    <i class="fas fa-calendar-alt"></i> Agende sua visita
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cards Section com imagens da web -->
+    <section class="cards-section">
+        <div class="container">
+            <h2 class="section-title">Produtos em Destaque</h2>
+            <div class="cards-grid">
+                <!-- Card 1 - Sala de Estar -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=500&h=350&fit=crop" alt="Sala de Estar">
+                    </div>
+                    <div class="card-content">
+                        <h3>Sala de Estar Completa</h3>
+                        <p>Design contemporâneo com máximo conforto</p>
+                        <div class="card-price">R$ 4.990,00</div>
+                        <a href="https://wa.me/5511999999999?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20a%20Sala%20de%20Estar" class="btn-whatsapp-card" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Comprar via WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2 - Cozinha Planejada -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=500&h=350&fit=crop" alt="Cozinha Planejada">
+                    </div>
+                    <div class="card-content">
+                        <h3>Cozinha Planejada</h3>
+                        <p>Funcionalidade e elegância para seu dia a dia</p>
+                        <div class="card-price">R$ 8.490,00</div>
+                        <a href="https://wa.me/5511999999999?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20a%20Cozinha%20Planejada" class="btn-whatsapp-card" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Comprar via WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 3 - Quarto Luxo -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=500&h=350&fit=crop" alt="Quarto Luxo">
+                    </div>
+                    <div class="card-content">
+                        <h3>Quarto Master Luxo</h3>
+                        <p>Seu refúgio de paz e tranquilidade</p>
+                        <div class="card-price">R$ 6.490,00</div>
+                        <a href="https://wa.me/5511999999999?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20o%20Quarto%20Master" class="btn-whatsapp-card" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Comprar via WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 4 - Home Office -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1593642532842-1dd4e3ab6e7a?w=500&h=350&fit=crop" alt="Home Office">
+                    </div>
+                    <div class="card-content">
+                        <h3>Home Office Moderno</h3>
+                        <p>Trabalhe com estilo e produtividade</p>
+                        <div class="card-price">R$ 3.490,00</div>
+                        <a href="https://wa.me/5511999999999?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20o%20Home%20Office" class="btn-whatsapp-card" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Comprar via WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé com Link WhatsApp -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4><i class="fas fa-home"></i> VivaDecora</h4>
+                    <p>Transformando lares desde 2020</p>
+                    <p style="font-size: 0.8rem; margin-top: 10px; opacity: 0.7;">
+                        <i class="fas fa-flask"></i> Site de demonstração
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <a href="https://wa.me/5511999999999?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações" class="whatsapp-float-btn" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Fale conosco
+                    </a>
+                </div>
+                <div class="footer-section">
+                    <h4>Links rápidos</h4>
+                    <a href="sobre.html" class="footer-link">Sobre & Local</a>
+                    <a href="agendar.html" class="footer-link">Agende sua visita</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 VivaDecora - Todos os direitos reservados | Site demonstrativo</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Login ADM -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="fecharLogin()">&times;</span>
+            <div class="modal-header">
+                <i class="fas fa-user-shield"></i>
+                <h2>Área do Administrador</h2>
+                <p style="color: #666; font-size: 0.9rem;">Visualize todos os agendamentos de visita</p>
+            </div>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="senha">Senha de Acesso:</label>
+                    <input type="password" id="senha" placeholder="Digite a senha administrativa" required>
+                </div>
+                <button type="submit" class="btn-submit-login">Acessar Dashboard</button>
+            </form>
+            <p class="demo-info"><i class="fas fa-key"></i> Demonstração: senha <strong>adm123</strong></p>
+        </div>
+    </div>
+
+    <!-- Modal Dashboard ADM (lista de agendamentos) -->
+    <div id="dashboardModal" class="modal">
+        <div class="modal-content modal-large">
+            <span class="close-modal" onclick="fecharDashboard()">&times;</span>
+            <div class="modal-header">
+                <i class="fas fa-calendar-check"></i>
+                <h2>Agendamentos de Visita</h2>
+                <p>Clientes que solicitaram visita à loja</p>
+            </div>
+            <div id="listaAgendamentos" class="lista-agendamentos">
+                <!-- Lista será preenchida via JavaScript -->
+            </div>
+            <div class="dashboard-actions">
+                <button onclick="exportarAgendamentos()" class="btn-exportar">
+                    <i class="fas fa-download"></i> Exportar CSV
+                </button>
+                <button onclick="limparAgendamentos()" class="btn-limpar">
+                    <i class="fas fa-trash-alt"></i> Limpar todos
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

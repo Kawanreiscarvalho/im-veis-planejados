@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agende sua Visita | VivaDecora</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="demo-banner">
+        <i class="fas fa-flask"></i> SITE DEMONSTRAÇÃO | Agendamento fictício - dados salvos localmente
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-home"></i>
+                <span>VivaDecora</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Início</a>
+                <a href="sobre.html" class="nav-link">Sobre & Local</a>
+                <button class="nav-btn btn-login" onclick="abrirLogin()">Login ADM</button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="agendamento-section">
+        <div class="container">
+            <div class="agendamento-card">
+                <div class="agendamento-header">
+                    <i class="fas fa-calendar-plus"></i>
+                    <h1>Agende sua visita à loja</h1>
+                    <p>Venha conhecer nossos produtos pessoalmente. Preencha o formulário abaixo e nossa equipe entrará em contato para confirmar o melhor horário.</p>
+                    <div class="destaque-demo">
+                        <i class="fas fa-info-circle"></i> Ambiente de demonstração - seus dados ficam salvos apenas no navegador
+                    </div>
+                </div>
+
+                <form id="formAgendamento" class="agendamento-form">
+                    <div class="form-group">
+                        <label for="nome">
+                            <i class="fas fa-user"></i> Nome Completo <span class="obrigatorio">*</span>
+                        </label>
+                        <input type="text" id="nome" name="nome" required 
+                               placeholder="Digite seu nome completo">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">
+                            <i class="fas fa-envelope"></i> E-mail <span class="obrigatorio">*</span>
+                        </label>
+                        <input type="email" id="email" name="email" required 
+                               placeholder="seuemail@exemplo.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cpf">
+                            <i class="fas fa-id-card"></i> CPF <span class="obrigatorio">*</span>
+                        </label>
+                        <input type="text" id="cpf" name="cpf" required 
+                               placeholder="000.000.000-00" maxlength="14">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="data">
+                                <i class="fas fa-calendar-day"></i> Data preferencial
+                            </label>
+                            <input type="date" id="data" name="data">
+                        </div>
+                        <div class="form-group">
+                            <label for="horario">
+                                <i class="fas fa-clock"></i> Horário preferencial
+                            </label>
+                            <select id="horario" name="horario">
+                                <option value="">Selecione um horário</option>
+                                <option value="09:00">09:00</option>
+                                <option value="10:00">10:00</option>
+                                <option value="11:00">11:00</option>
+                                <option value="14:00">14:00</option>
+                                <option value="15:00">15:00</option>
+                                <option value="16:00">16:00</option>
+                                <option value="17:00">17:00</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-submit-agendamento">
+                        <i class="fas fa-check-circle"></i> Confirmar Agendamento
+                    </button>
+                </form>
+
+                <div id="mensagemFeedback" class="mensagem-feedback"></div>
+                
+                <div class="whatsapp-alternativa">
+                    <p>Prefere agendar por WhatsApp?</p>
+                    <a href="https://wa.me/5511999999999?text=Olá!%20Gostaria%20de%20agendar%20uma%20visita%20à%20loja" target="_blank" class="btn-whatsapp-agendamento">
+                        <i class="fab fa-whatsapp"></i> Falar com atendente
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modais -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="fecharLogin()">&times;</span>
+            <div class="modal-header">
+                <i class="fas fa-user-shield"></i>
+                <h2>Área do Administrador</h2>
+            </div>
+            <form id="loginFormAgendar">
+                <div class="form-group">
+                    <label for="senhaAgendar">Senha de Acesso:</label>
+                    <input type="password" id="senhaAgendar" placeholder="Digite a senha administrativa" required>
+                </div>
+                <button type="submit" class="btn-submit-login">Acessar Dashboard</button>
+            </form>
+            <p class="demo-info">Demonstração: senha <strong>adm123</strong></p>
+        </div>
+    </div>
+
+    <div id="dashboardModal" class="modal">
+        <div class="modal-content modal-large">
+            <span class="close-modal" onclick="fecharDashboard()">&times;</span>
+            <div class="modal-header">
+                <i class="fas fa-calendar-check"></i>
+                <h2>Agendamentos de Visita</h2>
+            </div>
+            <div id="listaAgendamentosDashboard" class="lista-agendamentos"></div>
+            <div class="dashboard-actions">
+                <button onclick="exportarAgendamentos()" class="btn-exportar">Exportar CSV</button>
+                <button onclick="limparAgendamentos()" class="btn-limpar">Limpar todos</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 VivaDecora - Todos os direitos reservados | Site demonstrativo</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
